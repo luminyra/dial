@@ -1,3 +1,5 @@
+<img align="right" src="https://images.luminyra.dev/luminyra/github/dial/logo-v6.webp" alt="A brass sundial and its shadow." width="96" height="96">
+
 # dial
 
 [![Go Reference](https://pkg.go.dev/badge/github.com/luminyra/dial.svg)](https://pkg.go.dev/github.com/luminyra/dial)
@@ -12,6 +14,8 @@ dial does calendar arithmetic for business rules: when a subscription renews, wh
 - **Business days.** Count T+n with your own list of holidays and extra working days, including weekends that a government turns into working days.
 - **Daily windows and working hours.** Windows may cross midnight. Working hours give the elapsed time between two instants and the instant at which a deadline falls.
 - **Clock changes.** Daylight saving time follows two documented rules in every part, tested minute by minute around changes of an hour, half an hour and a whole day.
+
+<p align="center"><img src="https://images.luminyra.dev/luminyra/github/dial/cover.webp" alt="A brass sundial on a stone slab casts a long blue shadow." width="640"></p>
 
 ## Contents
 
@@ -99,6 +103,8 @@ period 2: 2027-03-31 to 2027-04-30
 payday: 2027-02-26 10:00:00 +0800 CST
 quiet until: 2027-02-01 07:00:00 +0800 CST
 ```
+
+<a href="https://images.luminyra.dev/luminyra/github/dial/demo.webp"><img src="https://images.luminyra.dev/luminyra/github/dial/demo.webp" alt="A monthly subscription starting January 31, 2027 in Shanghai renews on February 28, March 31 and April 30." width="960"></a>
 
 ## Common tasks
 
