@@ -38,10 +38,10 @@ For recurrence rules alone, [rrule-go](https://github.com/teambition/rrule-go) i
 ## Install
 
 ```sh
-go get github.com/luminyra/dial@main
+go get github.com/luminyra/dial
 ```
 
-There is no released version yet, so this installs the current state of the main branch. dial requires Go 1.27 or later and imports only the standard library.
+dial requires Go 1.27 or later and imports only the standard library.
 
 dial embeds no time zone database. `time.LoadLocation` finds the one of the system or of the Go installation; in a minimal container, import `time/tzdata` in your main package.
 
@@ -285,7 +285,7 @@ Recurrence rules are tested with every example of RFC 5545 section 3.8.5.3, and 
 
 ## Versioning
 
-dial follows [semantic versioning](https://semver.org/). No version has been released yet. Minor releases before v1.0 may change the API. Changes are listed in the [changelog](CHANGELOG.md).
+dial follows [semantic versioning](https://semver.org/). Minor releases before v1.0 may change the API. Changes are listed in the [changelog](CHANGELOG.md).
 
 ## Contributing
 
